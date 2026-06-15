@@ -1,0 +1,7 @@
+FROM python:3.10
+
+WORKDIR /build
+
+COPY requirements_lambda.txt .
+
+RUN pip install --default-timeout=1000 -r requirements_lambda.txt -t /build
